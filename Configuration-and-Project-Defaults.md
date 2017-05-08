@@ -1,4 +1,4 @@
-By default we are looking for 
+By default we collect first arguments of the 
 `__()` and `_t()` function calls 
 in `*.js` and `*.php` files 
 of `app` and `resources` folders.
