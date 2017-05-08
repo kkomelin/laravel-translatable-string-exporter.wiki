@@ -1,7 +1,7 @@
 By default we collect first arguments of the 
 `__()` and `_t()` function calls 
 in `*.js` and `*.php` files 
-of `app` and `resources` folders.
+located in `app` and `resources` folders.
 
 To change the defaults, you might want to copy config file into your project `config` folder and make changes in it:
 
