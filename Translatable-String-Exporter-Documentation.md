@@ -1,4 +1,2 @@
-[Translatable String Exporter](https://github.com/kkomelin/laravel-translatable-string-exporter) Documentation
-====
-
+- [Github Project Page](https://github.com/kkomelin/laravel-translatable-string-exporter)
 - [Configuration and Project Defaults](./Configuration-and-Project-Defaults)
