@@ -1,2 +1,3 @@
 - [Github Project Page](https://github.com/kkomelin/laravel-translatable-string-exporter)
+- [Project README](https://github.com/kkomelin/laravel-translatable-string-exporter/blob/master/README.md)
 - [Configuration and Project Defaults](./Configuration-and-Project-Defaults)
