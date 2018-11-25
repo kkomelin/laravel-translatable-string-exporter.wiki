@@ -1,5 +1,5 @@
 By default we collect first arguments of the 
-`__()` and `_t()` function calls 
+`__()`, `_t()`, `@lang()` function calls 
 in `*.js` and `*.php` files 
 located in `app` and `resources` folders.
 
