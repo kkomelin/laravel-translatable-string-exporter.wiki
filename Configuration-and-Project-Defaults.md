@@ -1,4 +1,4 @@
-By default we collect first arguments of the 
+By default we collect and sort alphabetically first arguments of the 
 `__()`, `_t()` and `@lang()` function calls 
 in `*.js` and `*.php` files 
 located in `app` and `resources` folders.
