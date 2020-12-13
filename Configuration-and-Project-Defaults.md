@@ -9,7 +9,7 @@
 | `sort-keys` | `true` | Indicates whether you need to sort the translations alphabetically by original strings (keys). It helps navigate a translation file and detect possible duplicates. |
 | `add-persistent-strings-to-translations` | `false` | Indicates whether keys from the persistent-strings file should be also added to translation files automatically on export if they don't yet exist there. |
 
-## Change defaults
+## Change configuration
 
 To change the defaults, you might want to copy the config file into your project `config` folder and make changes in it:
 
