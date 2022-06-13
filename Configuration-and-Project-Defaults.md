@@ -3,6 +3,7 @@
 | Config variable | Default       | Meaning  |
 |:--------------- |:-------------:|:-------- |
 | `directories`    | `app`, `resources` | Directories to search in. |
+| `excluded-directories`    | No value | Directories to exclude from search. These directories should be relative to the ones listed in `directories`. For example, if you have 'resources' in `directories`, then to ignore the 'resources/ignored' directory, you need to add 'ignored' to the `excluded-directories` list. |
 | `patterns`       | `*.php`, `*.js` | File patterns to search for. |
 | `allow-newlines` | `false`      | Indicates whether new lines are allowed in translations. |
 | `functions` | `__`, `_t`, `@lang` | Translation function names. If your function name contains $ escape it using \\$ . |
